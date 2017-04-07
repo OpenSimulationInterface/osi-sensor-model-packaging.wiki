@@ -7,10 +7,10 @@
     * Initialize and Update the referenced OSI sub-module: `git submodule update --init`
     * Create a new directory `build` and navigate into it using the following command: `mkdir examples/build && cd examples/build` 
     * Generate a build configuration:
-```cmd 
+      ```cmd 
 cmake .. [-G <generator>] 
 ```
-Now you can build the examples using the following commands:
-```cmd 
+      Now you can build the examples using the following commands:
+      ```cmd 
 cmake --build . 
 ```
