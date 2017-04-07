@@ -8,9 +8,9 @@
     * Create a new directory `build` and navigate into it using the following command: `mkdir examples/build && cd examples/build` 
     * Generate a build configuration:
       ```cmd 
-cmake .. [-G <generator>] 
-```
+      cmake .. [-G <generator>] 
+      ```
       Now you can build the examples using the following commands:
       ```cmd 
-cmake --build . 
-```
+      cmake --build . 
+      ```
